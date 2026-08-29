@@ -1,7 +1,7 @@
 ## Introduction
 
 Hi, I'm Norex, a student at the Unversity of Benin.
-I do C#, game development (unity), graphics programming, web development(occasionally), machine learning research (searching for a better way to fit the curve 🙂)
+I do C#, game development (unity), graphics programming, web development(occasionally), machine learning research
 
 ## Top Projects
 
